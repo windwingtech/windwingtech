@@ -10,3 +10,7 @@
 
 ## 🚀 我的开源项目
 
+- [WingCmdPalette](https://github.com/windwingtech/wingcmdpalette) - Windows 桌面快捷命令面板
+- [WingMemo](https://github.com/windwingtech/wingmemo) - 轻量本地优先的 Markdown 便签应用
+- [WingMenu](https://github.com/windwingtech/wingmenu) - 基于 Go 的终端交互式命令菜单
+- [WingWebTool](https://github.com/windwingtech/wingwebtool) - 本地优先的插件式 Web 工具箱
